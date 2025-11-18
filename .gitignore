@@ -1,0 +1,43 @@
+# STM32CubeIDE build output
+build/
+Debug/
+Release/
+
+# IDE metadata
+.settings/
+.metadata/
+*.log
+*.launch
+
+# Object and build artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# macOS system files
+.DS_Store
+# STM32CubeIDE build output
+build/
+Debug/
+Release/
+
+# IDE metadata
+.settings/
+.metadata/
+*.log
+*.launch
+
+# Object and build artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# macOS system files
+.DS_Store
+
